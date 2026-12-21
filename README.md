@@ -37,8 +37,12 @@ Our primary technical achievement is building a robust mapping pipeline that res
 ---
 
 ## 📊 Dashboard Visualizations
-Our analysis generated a 3-part financial dashboard (![Mutual Fund Flow Intelligence Dashboard](dashboard.png)
-):
+Our analysis generated a 3-part financial dashboard automatically using Matplotlib:
+
+![Mutual Fund Flow Intelligence Dashboard](dashboard.png)
+
+### Key Visual Areas Analyzed:
+
 1. **Net Fund Flows by Category (April - Nov)**: Visualizes the shifting behavior of retail investors away from high-volatility debt schemes.
 2. **AUM Bridge Components**: Highlights that market appreciation is the primary driver of AUM expansion.
 3. **November Equity Flow Deep-Dive**: Isolates the category-specific impact of November's retail equity slowdown.
