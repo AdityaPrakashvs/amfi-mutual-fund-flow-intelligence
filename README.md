@@ -42,6 +42,11 @@ Our analysis generated a 3-part financial dashboard (`dashboard.png`):
 2. **AUM Bridge Components**: Highlights that market appreciation is the primary driver of AUM expansion.
 3. **November Equity Flow Deep-Dive**: Isolates the category-specific impact of November's retail equity slowdown.
 
+### 🔗 Live Interactive Dashboard
+Explore the full interactive dashboard with **3 dynamic slicers** (`Month`, `Group`, `Category`), **4 KPI scorecards**, and **6 financial charts** (including the AUM Bridge):
+
+👉 **[Open Live Google Sheets Dashboard](https://docs.google.com/spreadsheets/d/1Ql5xhrRnuTcqdoXp9yyQHUpebRXSUE660mhOyxwKBmc/edit?usp=sharing)** *(View-only)*
+
 ---
 
 ## 🧑‍💻 How to Run the Code
