@@ -62,7 +62,7 @@ You can run this notebook directly in your browser without uploading files manua
 ---
 
 ## 👥 Team
-This is a collaborative project completed by a Group of MBA Finance Students:
+This project was executed collaboratively by **Group  of MBA Applied Finance, Class of 2026–27, Chitkara Business School**, with all six members contributing equally across data extraction, Python schema mapping, AUM bridge reconciliation, dashboard design, and financial analysis:
 * **Aditya Prakash**
 * **Amit Narayan Dubey**
 * **Ayush Tripathi**
