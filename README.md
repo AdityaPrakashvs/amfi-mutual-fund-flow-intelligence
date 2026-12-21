@@ -56,8 +56,8 @@ You can run this notebook directly in your browser without uploading files manua
 
 ---
 
-## 👥 Team & Credit Contributions
-This is a collaborative project completed by Group 3:
+## 👥 Team
+This is a collaborative project completed by a Group of MBA Finance Students:
 * **Aditya Prakash**
 * **Amit Narayan Dubey**
 * **Ayush Tripathi**
