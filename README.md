@@ -68,4 +68,11 @@ This project was executed collaboratively by **Group of MBA Finance, Chitkara Bu
 * **Ayush Tripathi**
 * **Aashna Sangal Pal** 
 * **Jiya** 
-* **Manya Vig** 
+* **Manya Vig**
+
+---
+
+## 🤖 AI Assistance & Methodology Acknowledgement
+
+In alignment with modern financial analytics workflows, **Gemini** was utilized within **Google Colab** and **Google Sheets** to accelerate Python pipeline scripting, regex schema-mapping, and dashboard formula structuring. All financial outputs, category reconciliations, and AUM bridge calculations were independently verified and audited by our group against official AMFI monthly reports.
+
