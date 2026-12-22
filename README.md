@@ -57,7 +57,7 @@ Explore the full interactive dashboard with **3 dynamic slicers** (`Month`, `Gro
 ## 🧑‍💻 How to Run the Code
 You can run this notebook directly in your browser without uploading files manually:
 
-[![Open In Colab](https://colab.research.google.com/drive/1IwirN6BluD0vVFfGd7NBKM7vq5tjLFy5?usp=sharing)
+[![Open In Colab](https://colab.research.google.com/drive/1IwirN6BluD0vVFfGd7NBKM7vq5tjLFy5?usp=sharing)](https://google.com)
 
 ---
 
