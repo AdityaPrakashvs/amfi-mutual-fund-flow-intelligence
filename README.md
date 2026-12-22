@@ -69,5 +69,3 @@ This project was executed collaboratively by the **Group of MBA Finance candidat
 
 ## 🤖 Tooling & AI-Assistance
 In alignment with modern financial analytics workflows, **Gemini** was utilized within Google Colab and Google Sheets to accelerate Python pipeline scripting, regex schema-mapping, and dashboard formula structuring. All financial outputs and category reconciliations were independently verified and audited against official AMFI monthly reports.
-# Mutual Fund Flow Intelligence (AMFI) 📈
-**Advanced Financial Data Analytics & Reconciliation Portfolio Project (April–November 2026)**
