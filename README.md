@@ -68,7 +68,10 @@ This project was executed collaboratively by **Group of MBA Finance, Chitkara Bu
 * **Ayush Tripathi**
 * **Aashna Sangal Pal** 
 * **Jiya** 
-* [**Manya Vig**](url)
+*www.linkedin.com/in/
+manyavig
+Vanity URL name
+
 
 ---
 
