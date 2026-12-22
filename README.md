@@ -2,7 +2,7 @@
 ### Advanced Financial Data Analytics & Reconciliation Portfolio Project (April 2024 – November 2026)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AdityaPrakashvs/amfi-mutual-fund-flow-intelligence/blob/main/MF_Flow_AMFI_Apr2024_Nov2026.ipynb)
-[![Google Sheets Dashboard](https://img.shields.io/badge/Live_Dashboard-Google_Sheets-00a887?style=flat&logo=googlesheets)](YOUR_NEW_GOOGLE_SHEETS_LINK_HERE)
+[![Google Sheets Dashboard](https://docs.google.com/spreadsheets/d/1ZE8aDWcy0LQfMg9fsrbsjLQMJlPNJXAoE3ZvuzPEgYc/edit?usp=sharing)](https://docs.google.com/spreadsheets/d/1ZE8aDWcy0LQfMg9fsrbsjLQMJlPNJXAoE3ZvuzPEgYc/edit?usp=sharing)
 
 An end-to-end Mutual Fund Flow Intelligence dashboard and Python pipeline using AMFI monthly reports. This project normalizes, maps, and reconciles 32 months of category-wise inflows, redemptions, net flows, and AUM to decode where investor capital shifted and how much of the total AUM fluctuation was driven by actual capital inflows versus market appreciation/depreciation.
 
@@ -21,7 +21,7 @@ This project solves this by:
 ## 📊 Interactive Live Dashboard
 The project features a high-fidelity **interactive dashboard** mapped to a professional executive wireframe layout:
 
-👉 **[Open Live Google Sheets Dashboard (View-only)](YOUR_NEW_GOOGLE_SHEETS_LINK_HERE)**
+👉 **[Open Live Google Sheets Dashboard (View-only)](https://docs.google.com/spreadsheets/d/1ZE8aDWcy0LQfMg9fsrbsjLQMJlPNJXAoE3ZvuzPEgYc/edit?usp=sharing)**
 
 ### Key Visual Dashboards Built:
 * **Retail Appetite:** Top 5 and Bottom 5 Equity Categories to highlight where active retail conviction lies.
