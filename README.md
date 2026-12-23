@@ -42,7 +42,8 @@ All 32 months reconcile with the printed totals (differences round to zero). In 
 **Latest month:** equity net inflow fell to ₹6,929 crore in November 2026 from ₹32,994 crore in October. Inflows fell and redemptions rose. Large Cap and Sectoral and Thematic saw net outflows.
  
 ![Dashboard](portfolio_dashboard_seaborn.png)
- 
+
+![Dashboard](finance_dashboard.png)
 ## How to run
 Open the notebook in Colab and choose **Runtime → Run all**. To run locally, install `pandas numpy matplotlib seaborn xlrd openpyxl jupyter`. To add a month, place its report in the matching `data/` folder using the same file name pattern, and update the written month references.
  
