@@ -56,10 +56,10 @@ Open the notebook in Colab and choose **Runtime → Run all**. To run locally, i
 Group 3, MBA Finance, Chitkara Business School:
 * **[Aditya Prakash](https://linkedin.com/in/iamadityaprakash)**
 * **[Amit Narayan Dubey](https://linkedin.com/in/amit-dubey-8339233a0)**
-* **[Ayush Tripathi]()**
-* **[Aashna Sangal Pal]()**
-* **[Jiya]()
-* **[Manya Vig](https://linkedin.com/in/manyavig)
+* **[Ayush Tripathi](https://www.linkedin.com/in/ayushhtripathi)**
+* **[Aashna Sangal Pal](https://linkedin.com/in/aashnasangalpal10)**
+* **[Jiya]()**
+* **[Manya Vig](https://linkedin.com/in/manyavig)**
  
 ## AI assistance
 Gemini was used in Google Colab and Google Sheets for scripting and formulas. Claude was used for documentation and to identify and fix the August 2025 extraction gap.
