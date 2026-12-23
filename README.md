@@ -3,7 +3,7 @@
  
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AdityaPrakashvs/amfi-mutual-fund-flow-intelligence/blob/main/MF_Flow_AMFI_Apr2024_Nov2026.ipynb)
 [![Google Sheets Dashboard](https://img.shields.io/badge/Live_Dashboard-Google_Sheets-00a887?style=flat&logo=googlesheets)](https://docs.google.com/spreadsheets/d/1ZE8aDWcy0LQfMg9fsrbsjLQMJlPNJXAoE3ZvuzPEgYc/edit?usp=sharing)
-[![Google Sheets Dashboard](https://docs.google.com/spreadsheets/d/1zg2HtNz0uBQlMDYgACRFe0vgEBIu5hQm8SYmypLuZJ8/edit?usp=sharing)](https://docs.google.com/spreadsheets/d/1zg2HtNz0uBQlMDYgACRFe0vgEBIu5hQm8SYmypLuZJ8/edit?usp=sharing) 
+[![Google Sheets Dashboard](https://img.shields.io/badge/Live_Dashboard-Google_Sheets-00a887?style=flat&logo=googlesheets)](https://docs.google.com/spreadsheets/d/1zg2HtNz0uBQlMDYgACRFe0vgEBIu5hQm8SYmypLuZJ8/edit?usp=sharing) 
 ## Objectives
 1. Find where investor money moved across asset classes and categories.
 2. Split the change in Assets Under Management (AUM) into investor net flows and other changes.
