@@ -1,7 +1,7 @@
 # Mutual Fund Flow Intelligence (AMFI)
 **32 months of Indian mutual fund flows and AUM, April 2024 – November 2026**
  
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AdityaPrakashvs/amfi-mutual-fund-flow-intelligence/main/blob/ipynb-files/MF_Flow_AMFI_Capstone_Lifecycle.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AdityaPrakashvs/amfi-mutual-fund-flow-intelligence/blob/main/ipynb-files/MF_Flow_AMFI_Capstone_Lifecycle.ipynb)
 [![Google Docs](https://img.shields.io/badge/Live_Capstone-Google_Docs-00a887?style=flat&logo=googledocs)](https://docs.google.com/document/d/1_dSxirbVM3JKSVaS0ovxYmEukjz-p7OwXREaEgYc_so/edit?usp=sharing)
 [![NotebookLM](https://shields.io+)](https://notebook.google.com/notebook/34f54923-0c86-46ad-9140-67441375d341)
 [![Google Sheets Dashboard](https://img.shields.io/badge/Live_Dashboard-Google_Sheets-00a887?style=flat&logo=googlesheets)](https://docs.google.com/spreadsheets/d/1zg2HtNz0uBQlMDYgACRFe0vgEBIu5hQm8SYmypLuZJ8/edit?usp=sharing) 
