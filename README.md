@@ -53,7 +53,13 @@ Open the notebook in Colab and choose **Runtime → Run all**. To run locally, i
 - Net flows do not show why investors moved money, or separate retail from institutional investors.
  
 ## Team
-Group 3, MBA Finance, Chitkara Business School: [Aditya Prakash](https://linkedin.com/in/iamadityaprakash), [Amit Narayan Dubey](https://linkedin.com/in/amit-dubey-8339233a0), Ayush Tripathi, Aashna Sangal Pal, Jya, [Manya Vig](https://linkedin.com/in/manyavig)
+Group 3, MBA Finance, Chitkara Business School:
+* **[Aditya Prakash](https://linkedin.com/in/iamadityaprakash)**
+* **[Amit Narayan Dubey](https://linkedin.com/in/amit-dubey-8339233a0)**
+* **[Ayush Tripathi]()**
+* **[Aashna Sangal Pal]()**
+* **[Jiya]()
+* **[Manya Vig](https://linkedin.com/in/manyavig)
  
 ## AI assistance
 Gemini was used in Google Colab and Google Sheets for scripting and formulas. Claude was used for documentation and to identify and fix the August 2025 extraction gap.
