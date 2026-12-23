@@ -2,7 +2,7 @@
 **32 months of Indian mutual fund flows and AUM, April 2024 – November 2026**
  
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AdityaPrakashvs/amfi-mutual-fund-flow-intelligence/blob/main/MF_Flow_AMFI_Capstone_Lifecycle.ipynb)
-[![Google Docs](https://shields.io)](https://docs.google.com/document/d/1_dSxirbVM3JKSVaS0ovxYmEukjz-p7OwXREaEgYc_so/edit?usp=sharing)
+[![Google Docs](https://shields.io/badge/Live_Dashboard-Google_Sheets-00a887?style=flat&logo=googledocs)](https://docs.google.com/document/d/1_dSxirbVM3JKSVaS0ovxYmEukjz-p7OwXREaEgYc_so/edit?usp=sharing)
 [![Google Sheets Dashboard](https://img.shields.io/badge/Live_Dashboard-Google_Sheets-00a887?style=flat&logo=googlesheets)](https://docs.google.com/spreadsheets/d/1zg2HtNz0uBQlMDYgACRFe0vgEBIu5hQm8SYmypLuZJ8/edit?usp=sharing) 
 ## Objectives
 1. Find where investor money moved across asset classes and categories.
